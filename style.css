@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #a407dd32;
+  padding: 2rem;
+}
+
+#perfil {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+#perfil img {
+  width: 150px;
+  border-radius: 50%;
+}
+.titulo {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 28px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+.repo-card{
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.repo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+}
+
+.repo-card h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  
+}
+
+.repo-card p {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.repo-info {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.repo-card a {
+  align-self: flex-start;
+  padding: 9px 16px;
+  background: #0761f4;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.followers {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.followers img {
+  width: 80px;       
+  height: 80px;
+  border-radius: 50%; 
+  object-fit: cover; 
+  border: 3px solid white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
